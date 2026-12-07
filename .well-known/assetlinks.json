@@ -3,6 +3,16 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
+      "package_name": "app.aidattakip",
+      "sha256_cert_fingerprints": [
+        "4F:A5:40:C2:FD:FB:44:CE:CB:22:86:A7:E5:C1:BB:68:CE:22:BA:B3:9F:34:67:3E:40:2D:64:E9:A1:C8:44:EC"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
       "package_name": "io.github.eelic642glitch.aidat",
       "sha256_cert_fingerprints": [
         "4F:A5:40:C2:FD:FB:44:CE:CB:22:86:A7:E5:C1:BB:68:CE:22:BA:B3:9F:34:67:3E:40:2D:64:E9:A1:C8:44:EC"
